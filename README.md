@@ -153,3 +153,14 @@ projekt-api   0.1       e9b52db04da8   19 minutes ago   1.67GB
 | `projekt-api:0.2` | Budowa wieloetapowa (`--no-cache-dir`, przeniesienie `/install`, `.dockerignore`, użytkownik `appuser`) | `1.25 GB` |
 
 Przejście na budowę wieloetapową oraz wykluczenie zbędnych plików w `.dockerignore` zmniejszyło rozmiar obrazu o **420 MB** (~25%), a uruchomienie kontenera na użytkowniku `appuser` ogranicza potencjalne skutki przejęcia procesu aplikacji.
+
+## Laboratorium 8
+
+## Ścieżka poprawki krytycznej (GitFlow)
+
+```text
+main       ---[v1.0.0]--------\---[PR #3: hotfix]---[v1.0.1]--->
+                               \                        |
+hotfix/*                        \---(poprawka + test)---/---(do develop)
+                                                              |
+develop    ---(zmiana rozwojowa)------------------------------+--->
