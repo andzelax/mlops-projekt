@@ -1,10 +1,8 @@
 """Informacja o wersji uslugi predykcyjnej."""
 
-import os
-
-WERSJA_API = "1.0.0"
+WERSJA_API = "1.0.1"
 
 
 def pobierz_wersje() -> str:
-    """Zwraca numer wersji uslugi."""
+    """Zwraca aktualny numer wersji uslugi."""
     return WERSJA_API
